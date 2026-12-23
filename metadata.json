@@ -1,0 +1,6 @@
+{
+  "name": "TraceLab",
+  "description": "Collaborative online compiler for Python, JavaScript, and C++ with real-time output, variable state inspection, and step-by-step algorithm visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
